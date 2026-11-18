@@ -9,11 +9,6 @@
 
 I like to build cool shit.
 
-Outside of coding, you’ll often find me:
-- 🎮 Playing and making video games  
-- 🎣 Relaxing with a fishing rod in hand  
-- 🚶 Taking long walks to recharge and find inspiration
-
 I'm building [Unveil](https://unveil.gg), game tools to help build your dream game.
 
 I make games under my studio, [Jupiter Wave](https://jupiter-wave.com)
