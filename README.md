@@ -18,7 +18,7 @@ I also love OSS and make time to work on [SDL](https://github.com/libsdl-org/SDL
 ---
 
 ### 🔧 Some Other Links
-- [PS2 Recomp Discord](https://discord.gg/VY7CqZEJuY) - Founded and maintain a 2k+ member PS2 recompilation research community.
+- [PS2 Recomp Discord](https://discord.gg/VY7CqZEJuY) - Founded and maintain a 2.1k+ member PS2 recompilation research community.
 - [Base Lint](https://github.com/marketplace/actions/base-lint-action) - Cross-browser safety, via GitHub Action and CLI.
 - [The Moon Page](https://themoon.page) - Educational site about the moon I made for my nephew.
 - [Strawberry Panic!](https://scratch.mit.edu/projects/1028858782/) - Scratch Game, learned in an evening so I could teach nephew.
