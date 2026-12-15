@@ -9,19 +9,19 @@
 
 I like to build cool shit.
 
-I'm building [Unveil](https://unveil.gg), game tools to help build your dream game.
+I'm building [Unveil](https://unveil.gg), game tools to help you build your dream game.
 
-I make games under my studio, [Jupiter Wave](https://jupiter-wave.com)
+I make games under my studio, [Jupiter Wave](https://jupiter-wave.com).
 
-I also love OSS and make time to work on [SDL](https://github.com/libsdl-org/SDL), [Godot](https://github.com/godotengine/godot), [LÖVE](https://github.com/love2d/love), [openMSX](https://github.com/openMSX/openMSX), and more.
+I also love open source and make time for [SDL](https://github.com/libsdl-org/SDL), [Godot](https://github.com/godotengine/godot), [LÖVE](https://github.com/love2d/love), [openMSX](https://github.com/openMSX/openMSX), and more.
 
 ---
 
 ### 🔧 Some Other Links
-- [PS2 Recomp Discord](https://discord.gg/VY7CqZEJuY) - Founded and maintain a 2.1k+ member PS2 recompilation research community.
+- [PS2 Recomp Discord](https://discord.gg/VY7CqZEJuY) - Founded and maintain a 2.1k+ member community researching PS2 recompilation.
 - [Base Lint](https://github.com/marketplace/actions/base-lint-action) - Cross-browser safety, via GitHub Action and CLI.
 - [The Moon Page](https://themoon.page) - Educational site about the moon I made for my nephew.
-- [Strawberry Panic!](https://scratch.mit.edu/projects/1028858782/) - Scratch Game, learned in an evening so I could teach nephew.
+- [Strawberry Panic!](https://scratch.mit.edu/projects/1028858782/) - Scratch game, learned in an evening so I could teach my nephew.
 
 <!-- - [tini.la](https://tini.la) - Link-in-bio pages with audience analytics and built-in email capture. -->
-<!-- - [pkadv.gg](https:pkadv.gg) - Get Pokemon Type Advantages - **Fast** -->
+<!-- - [pkadv.gg](https://pkadv.gg) - Get Pokemon type advantages, fast. -->
