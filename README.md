@@ -13,7 +13,7 @@ I'm building [Unveil](https://unveil.gg), game tools to help you build your drea
 
 I make games under my studio, [Jupiter Wave](https://jupiter-wave.com).
 
-I also love open source and make time for [SDL](https://github.com/libsdl-org/SDL), [Godot](https://github.com/godotengine/godot), [LÖVE](https://github.com/love2d/love), [openMSX](https://github.com/openMSX/openMSX), and more.
+I also love open source and make time for [Hermes Agent](https://github.com/NousResearch/hermes-agent), [SDL](https://github.com/libsdl-org/SDL), [Godot](https://github.com/godotengine/godot), [LÖVE](https://github.com/love2d/love), [openMSX](https://github.com/openMSX/openMSX), and more.
 
 ---
 
